@@ -257,3 +257,8 @@ body[data-jp-theme-light='false'] {
 #jp-MainLogo {
   color: var(--jp-ui-font-color1);
 }
+
+@media (pointer: coarse) and (max-width: 900px) {
+  :root { --jp-code-font-size: 16px; }          /* cell editors */
+  input, textarea, select { font-size: 16px; }  /* rename, search, chat box, dialogs */
+}
